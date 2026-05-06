@@ -75,11 +75,3 @@ The default hotkey is **Y**. You can change it in the game’s control settings 
 
 ---
 
-## 🔧 Building from source
-
-If you want to compile the mod yourself:
-
-```bash
-git clone https://github.com/frostpierce/tnt-cart.git
-cd tnt-cart
-./gradlew build
